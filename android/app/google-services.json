@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468664197488",
+    "project_id": "aaq-relogio-apocalipse-ads",
+    "storage_bucket": "aaq-relogio-apocalipse-ads.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468664197488:android:1ee31b9bf1ea1cfb66efb5",
+        "android_client_info": {
+          "package_name": "com.example.apocalypse_clock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGUv-ujqqd6vx9_omaqTAcFLWZZenBNso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
